@@ -25,7 +25,7 @@ Here is how to add an addon in blender and how to do some simple scripting.  You
 
 Next, how to do some simple scripting is easier than it seems once you find out a little bit about the blender UI.  When you launch blender there is a drop down menu on the top left side in the Info Bar that says default.  Drop that down and select scripting.  That will take you to the scripting screen layout.  You will see the Info Bar still across the very top, a Text Editor on the upper left, the 3D View on the upper right, the Outliner on the upper far right and the Properties panel on the right side.  In the lower left is the interactive Python Console. 
 
-There are also two other Python areas, the external System Console and the Info Area barely noticeable in the bottom of the Info Bar.  The external System Console toggle in ms windoze can be found under the Window menu in the Info Bar. In Linux and OS X launch blender from the CLI.  On the bottom of the Info Bar there is a one or two line area that can be expanded that will sometimes have python output. The Info Area and System Console are for troubleshooting mostly.  Most of the work will be done in the Py Console and the Text Editor.
+There are also two other Python areas, the external System Console and the Info Area barely noticeable in the bottom of the Info Bar.  The external System Console toggle in ms windoze can be found under the Window menu in the Info Bar. In Linux and OS X launch blender from the CLI.  On the bottom of the Info Bar there is a one or two line area that can be expanded that will sometimes have Python output. The Info Area and System Console are for troubleshooting mostly.  Most of the work will be done in the Py Console and the Text Editor.
 
 In the Text Editor you will see a Templates menu.  If you select something out of that it will populate the Text Editor with a script.  You then Right Click with your mouse and select Run Script.  You can poke around there but you will probably need some blender experience to know what is happening.  Still feel free to experiment. If you need to reset blender just exit out of the program and launch it again to start fresh.
 
@@ -41,8 +41,8 @@ Here is a list of some getting started tutorials next that can help you get more
 After you get some bearings you can search for video and written tutorials.  Most are done by enthusiasts in the community so the quality and usefulness varies widely. It is suggested to preview them by scanning ahead in the video and reading the notes to make best use of your time.
 
 **Working with the Fracture Modifier Branch**<br />
-Here is the Fracture Modifier team's project you might be interested in helping out with:
-We will be adding an automatic update feature to our helper addon.  Here is the two repos you can fork:<br />
+Here is the Fracture Modifier team's project you might be interested in helping out with.
+We will be adding an automatic update feature to our helper addon.  Here are the two repos you can fork:<br />
 <https://github.com/JT-a/blender-fracture-helper><br />
 <https://github.com/JT-a/blender-addon-updater><br />
 
